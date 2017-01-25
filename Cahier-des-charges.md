@@ -1,5 +1,3 @@
-# Cahier des charges
-
 ## Galactic Empire (Nom provisoire)
 
 _Jeu univers / conquête spaciale_
