@@ -34,7 +34,7 @@ Lorsqu'un utilisateur crée un compte:
     * Laboratoire de recherche (Recherche création attaque, défense, extraction)
   * Vaisseaux:
     * Quantité d'énergie maximale -> déplacement
-    * Force de frappe
+    * Force de frappe (Points d'attaque)
   * Système de défense:
     * Systèmes actifs:
       * Missiles, tourelles, etc. Ne dépensent pas d'énergie, mais font baisser les points d'attaque de l'attaquant
